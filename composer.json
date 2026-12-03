@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/owattributebackoffice",
+    "description": "owattributebackoffice extension for Exponential",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/owattributebackoffice",
+    "authors": [
+        {
+            "name": "Open-Wide",
+            "homepage": "https://github.com/Open-Wide",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/owattributebackoffice/issues",
+        "source": "https://github.com/se7enxweb/owattributebackoffice"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "owattributebackoffice",
+        "exponential-extension-name": "owattributebackoffice",
+        "ezpublish-legacy-extension-name": "owattributebackoffice"
+    }
+}

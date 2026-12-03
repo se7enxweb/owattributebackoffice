@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="owattributebackoffice">
+    <metadata>
+        <name>owattributebackoffice</name>
+        <version>1.1</version>
+        <status>approved</status>
+        <copyright>Copyright (C) Open-Wide; Copyright (C) 2026 7x</copyright>
+        <license>see the LICENSE file</license>
+        <info_url>https://github.com/se7enxweb/owattributebackoffice</info_url>
+    </metadata>
+</extension>
